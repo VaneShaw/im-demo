@@ -1,0 +1,23 @@
+.DS_Store
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# Backend
+backend/target/
+
+# Flutter
+flutter/.dart_tool/
+flutter/.flutter-plugins
+flutter/.flutter-plugins-dependencies
+flutter/.packages
+flutter/.pub/
+flutter/.pub-cache/
+flutter/build/
+flutter/ios/Pods/
+flutter/ios/.symlinks/
+flutter/macos/Pods/
+flutter/linux/flutter/ephemeral/
+flutter/windows/flutter/ephemeral/

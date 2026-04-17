@@ -1,0 +1,13 @@
+{
+  "code": 0,
+  "message": "ok",
+  "data": {
+    "card_id": "hero_20260417",
+    "title": "Architectural Whispers: The New Design Era",
+    "subtitle": "今日发现",
+    "image_url": "https://cdn.example.com/discover/hero-20260417.png",
+    "button_text": "查看更多",
+    "target_type": "web",
+    "target_value": "https://example.com/editorial/architectural-whispers"
+  }
+}

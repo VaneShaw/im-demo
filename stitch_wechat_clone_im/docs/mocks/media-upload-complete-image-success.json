@@ -1,0 +1,14 @@
+{
+  "code": 0,
+  "message": "ok",
+  "data": {
+    "media_id": "media_1001",
+    "media_type": "image",
+    "url": "https://cdn.example.com/im/c_1001/2026/04/17/media_1001.jpg",
+    "content_type": "image/jpeg",
+    "size": 245312,
+    "width": 1080,
+    "height": 1440,
+    "duration_ms": null
+  }
+}

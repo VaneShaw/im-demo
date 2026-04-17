@@ -1,0 +1,83 @@
+{
+  "code": 0,
+  "message": "ok",
+  "data": {
+    "groups": [
+      {
+        "group_key": "service",
+        "items": [
+          {
+            "key": "service",
+            "title": "服务",
+            "icon": "payments",
+            "icon_color": "#006d33",
+            "target_type": "route",
+            "target_value": "/service",
+            "visible": true,
+            "sort": 10
+          }
+        ]
+      },
+      {
+        "group_key": "feature",
+        "items": [
+          {
+            "key": "favorites",
+            "title": "收藏",
+            "icon": "favorite",
+            "icon_color": "#ffb4aa",
+            "target_type": "route",
+            "target_value": "/favorites",
+            "visible": true,
+            "sort": 20
+          },
+          {
+            "key": "moments",
+            "title": "朋友圈",
+            "icon": "photo_library",
+            "icon_color": "#006d33",
+            "target_type": "route",
+            "target_value": "/moments",
+            "visible": true,
+            "sort": 30
+          },
+          {
+            "key": "wallet_cards",
+            "title": "卡包",
+            "icon": "credit_card",
+            "icon_color": "#45e17c",
+            "target_type": "route",
+            "target_value": "/wallet/cards",
+            "visible": true,
+            "sort": 40
+          },
+          {
+            "key": "emoji_store",
+            "title": "表情",
+            "icon": "sentiment_satisfied",
+            "icon_color": "#ffda44",
+            "target_type": "route",
+            "target_value": "/emoji",
+            "visible": true,
+            "sort": 50
+          }
+        ]
+      },
+      {
+        "group_key": "settings",
+        "items": [
+          {
+            "key": "settings",
+            "title": "设置",
+            "icon": "settings",
+            "icon_color": "#1a1c1c",
+            "target_type": "route",
+            "target_value": "/profile/settings",
+            "visible": true,
+            "sort": 60
+          }
+        ]
+      }
+    ]
+  }
+}

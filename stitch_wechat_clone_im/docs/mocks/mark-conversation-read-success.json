@@ -1,0 +1,9 @@
+{
+  "code": 0,
+  "message": "ok",
+  "data": {
+    "conversation_id": "c_1001",
+    "last_read_seq": 220,
+    "unread_count": 0
+  }
+}

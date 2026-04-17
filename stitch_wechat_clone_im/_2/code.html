@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+
+<html class="light" lang="zh-CN"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "outline-variant": "#bbcbba",
+                        "on-background": "#1a1c1c",
+                        "on-error": "#ffffff",
+                        "on-error-container": "#93000a",
+                        "surface-container-highest": "#e2e2e2",
+                        "secondary-fixed-dim": "#96d5a0",
+                        "on-primary-fixed-variant": "#005225",
+                        "on-secondary-container": "#357044",
+                        "surface-tint": "#006d33",
+                        "primary-fixed-dim": "#45e17c",
+                        "primary": "#006d33",
+                        "on-secondary-fixed": "#00210b",
+                        "surface-container-high": "#e8e8e8",
+                        "on-tertiary": "#ffffff",
+                        "inverse-surface": "#2f3131",
+                        "on-surface": "#1a1c1c",
+                        "on-primary": "#ffffff",
+                        "on-tertiary-container": "#741c16",
+                        "error": "#ba1a1a",
+                        "on-surface-variant": "#3d4a3d",
+                        "surface-dim": "#dadada",
+                        "surface-container": "#eeeeee",
+                        "secondary-container": "#b1f2bb",
+                        "inverse-primary": "#45e17c",
+                        "outline": "#6c7b6c",
+                        "primary-fixed": "#66ff95",
+                        "inverse-on-surface": "#f1f1f1",
+                        "on-primary-fixed": "#00210b",
+                        "tertiary-fixed-dim": "#ffb4aa",
+                        "surface-container-lowest": "#ffffff",
+                        "on-primary-container": "#00471f",
+                        "tertiary-fixed": "#ffdad5",
+                        "surface-bright": "#f9f9f9",
+                        "tertiary": "#a23d33",
+                        "tertiary-container": "#ff8475",
+                        "error-container": "#ffdad6",
+                        "surface-container-low": "#f3f3f3",
+                        "on-secondary": "#ffffff",
+                        "secondary": "#2f6a3f",
+                        "background": "#f9f9f9",
+                        "primary-container": "#07c160",
+                        "secondary-fixed": "#b1f2bb",
+                        "surface-variant": "#e2e2e2",
+                        "on-secondary-fixed-variant": "#135129",
+                        "on-tertiary-fixed": "#410001",
+                        "on-tertiary-fixed-variant": "#82261e",
+                        "surface": "#f9f9f9"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "fontFamily": {
+                        "headline": ["Plus Jakarta Sans"],
+                        "body": ["Inter"],
+                        "label": ["Inter"]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            display: inline-block;
+            line-height: 1;
+            text-transform: none;
+            letter-spacing: normal;
+            word-wrap: normal;
+            white-space: nowrap;
+            direction: ltr;
+        }
+        .chat-container {
+            height: calc(100vh - 144px);
+            scrollbar-width: none;
+        }
+        .chat-container::-webkit-scrollbar {
+            display: none;
+        }
+    </style>
+<style>
+        body {
+            min-height: max(884px, 100dvh);
+        }
+    </style>
+</head>
+<body class="bg-surface-container-low font-body text-on-surface">
+<!-- Top Navigation Shell (Contextual Transactional State: Back + More) -->
+<header class="fixed top-0 w-full z-50 bg-[#f9f9f9]/85 backdrop-blur-md flex justify-between items-center px-4 h-16">
+<div class="flex items-center gap-3">
+<button class="flex items-center justify-center w-10 h-10 rounded-full hover:bg-gray-200/50 transition-colors">
+<span class="material-symbols-outlined text-on-background">arrow_back_ios_new</span>
+</button>
+<div class="flex flex-col">
+<h1 class="font-headline font-semibold text-lg text-on-background leading-tight">朱莉安·索恩</h1>
+<span class="text-[10px] text-primary font-medium tracking-wide">在线</span>
+</div>
+</div>
+<div class="flex items-center gap-1">
+<button class="flex items-center justify-center w-10 h-10 rounded-full hover:bg-gray-200/50 transition-colors">
+<span class="material-symbols-outlined text-on-background">more_horiz</span>
+</button>
+</div>
+</header>
+<!-- Main Chat Canvas -->
+<main class="chat-container overflow-y-auto px-4 pt-20 pb-6 flex flex-col space-y-6">
+<!-- Date Marker -->
+<div class="flex justify-center">
+<span class="bg-surface-container-highest/50 text-on-surface-variant text-[11px] font-bold px-3 py-1 rounded-full uppercase tracking-widest">今天</span>
+</div>
+<!-- Encryption Whisper -->
+<div class="flex justify-center">
+<div class="bg-surface-container-highest px-3 py-1.5 rounded-xl flex items-center gap-2">
+<span class="material-symbols-outlined text-[14px] text-on-surface-variant">lock</span>
+<span class="text-[11px] font-medium text-on-surface-variant">端到端加密</span>
+</div>
+</div>
+<!-- Incoming Message -->
+<div class="flex items-end gap-3 max-w-[85%]">
+<img class="w-9 h-9 rounded-xl object-cover flex-shrink-0" data-alt="Portrait of a professional woman with a warm smile, natural lighting, soft blurred office background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDjLNje3hHMDXlwC9iWKqgCa2w_N5DNbuCgMgSkpMJrWnf3N2sT4gVOkvZAYHYbC_rl9pQrxk5c4ZHKqhGcLbMkf7KflfzGA4tT4H1I06SfYU5FuvfQmnlHovWogwX3NvaxqyBsxYZZ4u8o_6o0qWx6HjQArZ5MfDtJ8UHb6HhWkjXhoUMPzcy8v_XXOmjI0OiXasUrSRtG-iEbD8g24D6UWFya_cFNW2Mk1Plk_MUNE2ukxrl4ziRFxmWLq7KH-f2amI3uJblfvKk"/>
+<div class="flex flex-col gap-1">
+<div class="bg-surface-container-highest text-on-surface p-4 rounded-xl rounded-bl-sm text-[15px] leading-relaxed">你看到新圣殿项目的最终建筑渲染图了吗？我觉得色调分层效果非常完美。</div>
+<span class="text-[10px] text-on-surface-variant ml-1">上午 10:42</span>
+</div>
+</div>
+<!-- Outgoing Message -->
+<div class="flex items-end gap-3 max-w-[85%] self-end flex-row-reverse">
+<img class="w-9 h-9 rounded-xl object-cover flex-shrink-0" data-alt="Modern professional male portrait, soft directional lighting, neutral studio background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBX9lfWsrIMJwbthZ_AIPgstwCdYt1GKCCvkR-dO_PHq7vkOZqJzNVotPFsoQP9x-74yByHAgDS3dMyUqF5ZgUzRAS7VXcAEBCgwytrRKwLeDF17k4Yf0obeKX1k_dlCQbUDnN3Tm-en0KPcEIxARVqSev-TIDbWwYBZXQNfFwdAhFGjo2s4q-G8psZDHgVeqvyqpGWA04USq3xHkEuH4pB1Bn3UofrJtm8fC9w5l-hkDB7IDgDq9FRA8CZe-sFRU7fx7oMhWGuUaM"/>
+<div class="flex flex-col items-end gap-1">
+<div class="bg-primary-container text-on-primary-container p-4 rounded-xl rounded-br-sm text-[15px] leading-relaxed">我刚刚看过了！“无缝”规则在大厅的应用让空间感变得非常有呼吸感。</div>
+<span class="text-[10px] text-on-surface-variant mr-1">上午 10:44</span>
+</div>
+</div>
+<!-- Incoming Message Group -->
+<div class="flex items-end gap-3 max-w-[85%]">
+<img class="w-9 h-9 rounded-xl object-cover flex-shrink-0" data-alt="Portrait of a professional woman with a warm smile, natural lighting, soft blurred office background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBk8pJzcEoD5esEf5JccMRWrtz4lr-EUB0xRJFe9MsNtS2YLV0qyBVFpcd4J4ahbBnB8zJ8_4voFzfQNVX0xlCsCE9yZcAHieQQTaAPi4LGW2Lt_54RI7LWoIEB-MpEIDs40FG4Su8guntaEr1CiWARc6ukrj5jCAaYV9HNTl-z8bbN7teJnueDfU6x3FRNiW85Mg6rky0fiItrfSVRt6dy4mzwDHpeJhJ7woddfrIbOT1P20tdQ89Rpga8UDk22ikeIyVcS6r-EBE"/>
+<div class="flex flex-col gap-2">
+<div class="bg-surface-container-highest text-on-surface p-4 rounded-xl rounded-bl-sm text-[15px] leading-relaxed">没错。这就是我们想要追求的“建筑耳语”。</div>
+<div class="bg-surface-container-highest text-on-surface p-4 rounded-xl rounded-bl-sm text-[15px] leading-relaxed">我们下午 2 点还要见面确定调色板吗？我想确保主容器绿色足够亮眼。</div>
+<span class="text-[10px] text-on-surface-variant ml-1">上午 10:45</span>
+</div>
+</div>
+<!-- Outgoing Message (Short) -->
+<div class="flex items-end gap-3 max-w-[85%] self-end flex-row-reverse">
+<img class="w-9 h-9 rounded-xl object-cover flex-shrink-0" data-alt="Modern professional male portrait, soft directional lighting, neutral studio background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBd8l87s6RSgRRjxdai5LUdE98GaFrOdZb2rtnrV3sQeYXoI-rYQ7FeTDLBokHGTeLJKSOQ_QkhKtizFkpVx_CIp3LVV7jT6nvN8yqHfLb0yWlai9dtX1rKrP31JF9r23Qz1jwCL25u7V8Ic6v0yy-DxYk1V11HtKupH8jqPWDjbWhA8sINmVgPIo6FOleSGQZef-zWjCwyrd2nk24hfq-JgmXRprYJ3bSUa7ulKiY1iheY4ulQ8WpyTNO40AnFfeuFy1pq-wf0wk0"/>
+<div class="flex flex-col items-end gap-1">
+<div class="bg-primary-container text-on-primary-container p-4 rounded-xl rounded-br-sm text-[15px] leading-relaxed">到时见。☕️</div>
+<span class="text-[10px] text-on-surface-variant mr-1">上午 10:47</span>
+</div>
+</div>
+</main>
+<!-- Bottom Action Shell (Message Input) -->
+<footer class="fixed bottom-0 left-0 w-full bg-surface-container-low px-4 pt-3 pb-8 flex items-center gap-3">
+<button class="flex items-center justify-center w-10 h-10 text-on-surface-variant hover:opacity-80 transition-opacity">
+<span class="material-symbols-outlined text-[28px]">mic</span>
+</button>
+<div class="flex-1 bg-surface-container-lowest h-11 rounded-full flex items-center px-4">
+<input class="w-full bg-transparent border-none focus:ring-0 text-[15px] placeholder:text-on-surface-variant/50" placeholder="消息..." type="text"/>
+</div>
+<button class="flex items-center justify-center w-8 h-10 text-on-surface-variant hover:opacity-80 transition-opacity">
+<span class="material-symbols-outlined text-[28px]">mood</span>
+</button>
+<button class="flex items-center justify-center w-8 h-10 text-on-surface-variant hover:opacity-80 transition-opacity">
+<span class="material-symbols-outlined text-[28px]">add_circle</span>
+</button>
+</footer>
+</body></html>

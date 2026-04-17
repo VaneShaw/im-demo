@@ -1,0 +1,13 @@
+{
+  "code": 0,
+  "message": "ok",
+  "data": {
+    "message_id": "m_10100",
+    "client_msg_id": "client_5b2c6b5e_002",
+    "conversation_id": "c_1001",
+    "media_id": "media_1001",
+    "seq": 221,
+    "sent_at": "2026-04-17T10:48:00+08:00",
+    "send_status": "sent"
+  }
+}

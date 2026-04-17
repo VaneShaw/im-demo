@@ -1,0 +1,11 @@
+{
+  "code": 0,
+  "message": "ok",
+  "data": {
+    "user_id": "u_10001",
+    "display_name": "Stitch 设计师",
+    "wechat_id": "Stitch_001",
+    "avatar_url": "https://cdn.example.com/avatar/me.png",
+    "qr_code_url": "https://cdn.example.com/qrcode/me.png"
+  }
+}

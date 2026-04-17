@@ -1,0 +1,12 @@
+{
+  "code": 0,
+  "message": "ok",
+  "data": {
+    "message_id": "m_10099",
+    "client_msg_id": "client_5b2c6b5e_001",
+    "conversation_id": "c_1001",
+    "seq": 220,
+    "sent_at": "2026-04-17T10:47:00+08:00",
+    "send_status": "sent"
+  }
+}

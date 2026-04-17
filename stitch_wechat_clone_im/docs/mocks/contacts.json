@@ -1,0 +1,79 @@
+{
+  "code": 0,
+  "message": "ok",
+  "data": {
+    "quick_actions": [
+      { "key": "new_friends", "title": "新的朋友", "icon": "person_add" },
+      { "key": "groups", "title": "群聊", "icon": "group" },
+      { "key": "tags", "title": "标签", "icon": "label" },
+      { "key": "official_accounts", "title": "公众号", "icon": "verified" }
+    ],
+    "groups": [
+      {
+        "initial": "A",
+        "contacts": [
+          {
+            "user_id": "u_3001",
+            "display_name": "Alex Rivera",
+            "avatar_url": "https://cdn.example.com/avatar/alex.png",
+            "avatar_text": "AR",
+            "is_verified": false
+          },
+          {
+            "user_id": "u_3002",
+            "display_name": "Arthur Morgan",
+            "avatar_url": "https://cdn.example.com/avatar/arthur-morgan.png",
+            "avatar_text": "AM",
+            "is_verified": false
+          }
+        ]
+      },
+      {
+        "initial": "B",
+        "contacts": [
+          {
+            "user_id": "u_3003",
+            "display_name": "Ben Thompson",
+            "avatar_url": "https://cdn.example.com/avatar/ben.png",
+            "avatar_text": "BT",
+            "is_verified": false
+          },
+          {
+            "user_id": "u_3004",
+            "display_name": "Bianca Sterling",
+            "avatar_url": null,
+            "avatar_text": "BS",
+            "is_verified": false
+          }
+        ]
+      },
+      {
+        "initial": "C",
+        "contacts": [
+          {
+            "user_id": "u_3005",
+            "display_name": "Caitlin Vance",
+            "avatar_url": "https://cdn.example.com/avatar/caitlin.png",
+            "avatar_text": "CV",
+            "is_verified": false
+          },
+          {
+            "user_id": "u_3006",
+            "display_name": "Chris Miller",
+            "avatar_url": "https://cdn.example.com/avatar/chris.png",
+            "avatar_text": "CM",
+            "is_verified": false
+          },
+          {
+            "user_id": "u_3007",
+            "display_name": "Claire Deneuve",
+            "avatar_url": "https://cdn.example.com/avatar/claire.png",
+            "avatar_text": "CD",
+            "is_verified": false
+          }
+        ]
+      }
+    ],
+    "index_list": ["A", "B", "C", "D", "E", "F", "G", "H", "I", "J", "K", "L", "#"]
+  }
+}

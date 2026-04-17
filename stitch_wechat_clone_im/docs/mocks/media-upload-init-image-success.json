@@ -1,0 +1,14 @@
+{
+  "code": 0,
+  "message": "ok",
+  "data": {
+    "media_id": "media_1001",
+    "media_type": "image",
+    "object_key": "im/c_1001/2026/04/17/media_1001.jpg",
+    "upload_url": "https://upload.example.com/im/c_1001/2026/04/17/media_1001.jpg",
+    "upload_headers": {
+      "Content-Type": "image/jpeg"
+    },
+    "expire_at": "2026-04-17T10:52:00+08:00"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "code": 0,
+  "message": "ok",
+  "data": {
+    "conversation_id": "c_1001",
+    "type": "single",
+    "title": "朱莉安·索恩",
+    "avatar_url": "https://cdn.example.com/avatar/julian.png",
+    "avatar_text": "朱",
+    "member_count": 2,
+    "presence_status": "online",
+    "encrypted": true,
+    "settings": {
+      "is_pinned": false,
+      "is_muted": false,
+      "show_read_receipt": false
+    }
+  }
+}

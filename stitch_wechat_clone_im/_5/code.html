@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+
+<html lang="zh-CN"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "inverse-on-surface": "#f1f1f1",
+                    "primary-fixed": "#66ff95",
+                    "on-secondary-fixed-variant": "#135129",
+                    "primary-container": "#07c160",
+                    "tertiary-fixed": "#ffdad5",
+                    "tertiary": "#a23d33",
+                    "surface-container": "#eeeeee",
+                    "on-tertiary-container": "#741c16",
+                    "surface-container-high": "#e8e8e8",
+                    "surface": "#f9f9f9",
+                    "background": "#f9f9f9",
+                    "secondary-fixed": "#b1f2bb",
+                    "on-primary-container": "#00471f",
+                    "on-error-container": "#93000a",
+                    "on-secondary-container": "#357044",
+                    "outline": "#6c7b6c",
+                    "on-primary": "#ffffff",
+                    "on-surface": "#1a1c1c",
+                    "surface-container-low": "#f3f3f3",
+                    "surface-container-highest": "#e2e2e2",
+                    "surface-dim": "#dadada",
+                    "surface-container-lowest": "#ffffff",
+                    "surface-bright": "#f9f9f9",
+                    "on-tertiary-fixed": "#410001",
+                    "tertiary-fixed-dim": "#ffb4aa",
+                    "on-secondary-fixed": "#00210b",
+                    "on-error": "#ffffff",
+                    "on-primary-fixed-variant": "#005225",
+                    "error-container": "#ffdad6",
+                    "inverse-primary": "#45e17c",
+                    "secondary-fixed-dim": "#96d5a0",
+                    "secondary": "#2f6a3f",
+                    "inverse-surface": "#2f3131",
+                    "error": "#ba1a1a",
+                    "on-primary-fixed": "#00210b",
+                    "on-surface-variant": "#3d4a3d",
+                    "primary-fixed-dim": "#45e17c",
+                    "surface-variant": "#e2e2e2",
+                    "secondary-container": "#b1f2bb",
+                    "on-tertiary": "#ffffff",
+                    "outline-variant": "#bbcbba",
+                    "primary": "#006d33",
+                    "tertiary-container": "#ff8475",
+                    "surface-tint": "#006d33",
+                    "on-background": "#1a1c1c",
+                    "on-tertiary-fixed-variant": "#82261e",
+                    "on-secondary": "#ffffff"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "fontFamily": {
+                    "headline": ["Plus Jakarta Sans"],
+                    "body": ["Inter"],
+                    "label": ["Inter"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f3f3f3;
+        }
+        .header-font {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface-container-low text-on-surface">
+<!-- TopAppBar -->
+<header class="fixed top-0 w-full z-50 bg-[#f9f9f9]/85 backdrop-blur-md flex justify-between items-center px-4 h-14 w-full">
+<div class="flex-1"></div>
+<h1 class="font-['Plus_Jakarta_Sans'] font-semibold text-lg text-[#1a1c1c]">Me</h1>
+<div class="flex-1 flex justify-end">
+<span class="material-symbols-outlined text-[#1a1c1c] text-xl cursor-pointer hover:opacity-80 transition-opacity">photo_camera</span>
+</div>
+</header>
+<main class="pt-14 pb-20">
+<!-- Profile Section -->
+<section class="bg-surface-container-lowest px-6 py-8 flex items-center mb-2">
+<div class="relative">
+<img alt="Profile" class="w-16 h-16 rounded-xl object-cover" data-alt="close-up portrait of a professional designer with a friendly expression in a bright studio with soft natural light" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAMBMY_ZUzh5dbSP3NWIsvLafiIjZsuhN5F--qq7WO7CTCZ_6f1D6080G7M-F5v2nm3RNOmeim5iKOqF0jVifO9Na1OkeZ0oF5BwuBIHePuYz-b1HDJsDtlpNSS4vZgzBgC1fMI8AL3mdzgRYgoa1heL0R7yWWQ1GdV2IuRZEwlXQ0RsoQxc-UsCqvq6VhnuGHEvsJKjqs7r_pW7et9xvtO_k20suxLKG9LOp5F-gkbIec4yGxfuDGPn0fZSAjTPVopCTd1XktBeFQ"/>
+</div>
+<div class="ml-5 flex-grow">
+<h2 class="text-xl font-bold header-font text-on-surface">Stitch 设计师</h2>
+<div class="flex items-center mt-1">
+<span class="text-on-surface-variant text-sm">微信号: Stitch_001</span>
+</div>
+</div>
+<div class="flex items-center space-x-2">
+<span class="material-symbols-outlined text-on-surface-variant text-xl">qr_code_2</span>
+<span class="material-symbols-outlined text-outline-variant">chevron_right</span>
+</div>
+</section>
+<!-- Functional List Group 1: Services -->
+<section class="bg-surface-container-lowest mb-2">
+<div class="flex items-center px-4 h-[56px] active:bg-surface-container transition-colors cursor-pointer">
+<span class="material-symbols-outlined text-primary text-2xl mr-4" style="font-variation-settings: 'FILL' 1;">payments</span>
+<span class="flex-grow text-[17px] font-medium">服务</span>
+<span class="material-symbols-outlined text-outline-variant">chevron_right</span>
+</div>
+</section>
+<!-- Functional List Group 2: Features -->
+<section class="bg-surface-container-lowest mb-2 divide-y divide-surface-container-low">
+<div class="flex items-center px-4 h-[56px] active:bg-surface-container transition-colors cursor-pointer">
+<span class="material-symbols-outlined text-[#ffb4aa] text-2xl mr-4" style="font-variation-settings: 'FILL' 1;">favorite</span>
+<span class="flex-grow text-[17px] font-medium">收藏</span>
+<span class="material-symbols-outlined text-outline-variant">chevron_right</span>
+</div>
+<div class="flex items-center px-4 h-[56px] active:bg-surface-container transition-colors cursor-pointer">
+<span class="material-symbols-outlined text-primary text-2xl mr-4" style="font-variation-settings: 'FILL' 1;">photo_library</span>
+<span class="flex-grow text-[17px] font-medium">朋友圈</span>
+<span class="material-symbols-outlined text-outline-variant">chevron_right</span>
+</div>
+<div class="flex items-center px-4 h-[56px] active:bg-surface-container transition-colors cursor-pointer">
+<span class="material-symbols-outlined text-[#45e17c] text-2xl mr-4" style="font-variation-settings: 'FILL' 1;">credit_card</span>
+<span class="flex-grow text-[17px] font-medium">卡包</span>
+<span class="material-symbols-outlined text-outline-variant">chevron_right</span>
+</div>
+<div class="flex items-center px-4 h-[56px] active:bg-surface-container transition-colors cursor-pointer">
+<span class="material-symbols-outlined text-[#ffda44] text-2xl mr-4" style="font-variation-settings: 'FILL' 1;">sentiment_satisfied</span>
+<span class="flex-grow text-[17px] font-medium">表情</span>
+<span class="material-symbols-outlined text-outline-variant">chevron_right</span>
+</div>
+</section>
+<!-- Functional List Group 3: Settings -->
+<section class="bg-surface-container-lowest mb-8">
+<div class="flex items-center px-4 h-[56px] active:bg-surface-container transition-colors cursor-pointer">
+<span class="material-symbols-outlined text-[#1a1c1c] text-2xl mr-4" style="font-variation-settings: 'FILL' 1;">settings</span>
+<span class="flex-grow text-[17px] font-medium">设置</span>
+<span class="material-symbols-outlined text-outline-variant">chevron_right</span>
+</div>
+</section>
+<!-- Editorial Decor/Status Section (Custom) -->
+<div class="px-6 py-4">
+<div class="bg-surface-container-lowest rounded-xl p-4 flex items-center justify-between shadow-sm">
+<div class="flex items-center">
+<div class="w-2 h-2 rounded-full bg-primary-container mr-3"></div>
+<p class="text-xs font-bold uppercase tracking-widest text-on-surface-variant font-label">Encrypted Sanctuary</p>
+</div>
+<span class="text-[10px] text-outline px-2 py-0.5 border border-outline-variant rounded-full">v8.0.45</span>
+</div>
+</div>
+</main>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 left-0 w-full flex justify-around items-center h-16 pb-safe bg-[#f3f3f3] z-50">
+<div class="flex flex-col items-center justify-center text-gray-500 hover:bg-gray-200 transition-colors cursor-pointer scale-95 active:scale-90 w-1/4 h-full">
+<span class="material-symbols-outlined text-2xl">chat_bubble</span>
+<span class="font-['Inter'] text-[10px] font-medium mt-1">Chats</span>
+</div>
+<div class="flex flex-col items-center justify-center text-gray-500 hover:bg-gray-200 transition-colors cursor-pointer scale-95 active:scale-90 w-1/4 h-full">
+<span class="material-symbols-outlined text-2xl">group</span>
+<span class="font-['Inter'] text-[10px] font-medium mt-1">Contacts</span>
+</div>
+<div class="flex flex-col items-center justify-center text-gray-500 hover:bg-gray-200 transition-colors cursor-pointer scale-95 active:scale-90 w-1/4 h-full">
+<span class="material-symbols-outlined text-2xl">explore</span>
+<span class="font-['Inter'] text-[10px] font-medium mt-1">Discover</span>
+</div>
+<div class="flex flex-col items-center justify-center text-[#07C160] hover:bg-gray-200 transition-colors cursor-pointer scale-95 active:scale-90 w-1/4 h-full">
+<span class="material-symbols-outlined text-2xl" style="font-variation-settings: 'FILL' 1;">person</span>
+<span class="font-['Inter'] text-[10px] font-medium mt-1">Me</span>
+</div>
+</nav>
+</body></html>

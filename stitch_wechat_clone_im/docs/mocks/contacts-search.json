@@ -1,0 +1,22 @@
+{
+  "code": 0,
+  "message": "ok",
+  "data": {
+    "items": [
+      {
+        "user_id": "u_3005",
+        "display_name": "Caitlin Vance",
+        "avatar_url": "https://cdn.example.com/avatar/caitlin.png",
+        "avatar_text": "CV",
+        "is_verified": false
+      },
+      {
+        "user_id": "u_3007",
+        "display_name": "Claire Deneuve",
+        "avatar_url": "https://cdn.example.com/avatar/claire.png",
+        "avatar_text": "CD",
+        "is_verified": false
+      }
+    ]
+  }
+}

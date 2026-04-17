@@ -1,0 +1,58 @@
+{
+  "code": 0,
+  "message": "ok",
+  "data": {
+    "items": [
+      {
+        "key": "moments",
+        "title": "朋友圈",
+        "icon": "camera",
+        "badge_type": "avatar_stack",
+        "badge_count": null,
+        "badge_avatar_urls": [
+          "https://cdn.example.com/avatar/moments-1.png"
+        ],
+        "target_type": "route",
+        "target_value": "/moments",
+        "visible": true,
+        "sort": 10
+      },
+      {
+        "key": "scan",
+        "title": "扫一扫",
+        "icon": "qr_code_scanner",
+        "badge_type": null,
+        "badge_count": null,
+        "badge_avatar_urls": null,
+        "target_type": "route",
+        "target_value": "/scan",
+        "visible": true,
+        "sort": 20
+      },
+      {
+        "key": "shake",
+        "title": "摇一摇",
+        "icon": "vibration",
+        "badge_type": null,
+        "badge_count": null,
+        "badge_avatar_urls": null,
+        "target_type": "route",
+        "target_value": "/shake",
+        "visible": true,
+        "sort": 30
+      },
+      {
+        "key": "channels",
+        "title": "视频号",
+        "icon": "live_tv",
+        "badge_type": "dot",
+        "badge_count": null,
+        "badge_avatar_urls": null,
+        "target_type": "route",
+        "target_value": "/channels",
+        "visible": true,
+        "sort": 70
+      }
+    ]
+  }
+}

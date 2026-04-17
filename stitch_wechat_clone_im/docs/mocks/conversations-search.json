@@ -1,0 +1,23 @@
+{
+  "code": 0,
+  "message": "ok",
+  "data": {
+    "items": [
+      {
+        "conversation_id": "c_1003",
+        "type": "group",
+        "title": "设计庇护所集体",
+        "avatar_url": null,
+        "avatar_text": "设",
+        "last_message_preview": "看看我发现的这些新的玻璃拟态纹理。",
+        "last_message_sender_name": "Julian",
+        "last_message_at": "2026-04-15T14:18:00+08:00",
+        "unread_count": 0,
+        "is_pinned": true,
+        "is_muted": false,
+        "presence_status": "offline"
+      }
+    ],
+    "next_cursor": null
+  }
+}

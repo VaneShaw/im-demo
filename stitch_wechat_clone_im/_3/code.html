@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+
+<html class="light" lang="zh-CN"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>耳语 - 聊天</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "outline-variant": "#bbcbba",
+                    "on-background": "#1a1c1c",
+                    "on-error": "#ffffff",
+                    "on-error-container": "#93000a",
+                    "surface-container-highest": "#e2e2e2",
+                    "secondary-fixed-dim": "#96d5a0",
+                    "on-primary-fixed-variant": "#005225",
+                    "on-secondary-container": "#357044",
+                    "surface-tint": "#006d33",
+                    "primary-fixed-dim": "#45e17c",
+                    "primary": "#006d33",
+                    "on-secondary-fixed": "#00210b",
+                    "surface-container-high": "#e8e8e8",
+                    "on-tertiary": "#ffffff",
+                    "inverse-surface": "#2f3131",
+                    "on-surface": "#1a1c1c",
+                    "on-primary": "#ffffff",
+                    "on-tertiary-container": "#741c16",
+                    "error": "#ba1a1a",
+                    "on-surface-variant": "#3d4a3d",
+                    "surface-dim": "#dadada",
+                    "surface-container": "#eeeeee",
+                    "secondary-container": "#b1f2bb",
+                    "inverse-primary": "#45e17c",
+                    "outline": "#6c7b6c",
+                    "primary-fixed": "#66ff95",
+                    "inverse-on-surface": "#f1f1f1",
+                    "on-primary-fixed": "#00210b",
+                    "tertiary-fixed-dim": "#ffb4aa",
+                    "surface-container-lowest": "#ffffff",
+                    "on-primary-container": "#00471f",
+                    "tertiary-fixed": "#ffdad5",
+                    "surface-bright": "#f9f9f9",
+                    "tertiary": "#a23d33",
+                    "tertiary-container": "#ff8475",
+                    "error-container": "#ffdad6",
+                    "surface-container-low": "#f3f3f3",
+                    "on-secondary": "#ffffff",
+                    "secondary": "#2f6a3f",
+                    "background": "#f9f9f9",
+                    "primary-container": "#07c160",
+                    "secondary-fixed": "#b1f2bb",
+                    "surface-variant": "#e2e2e2",
+                    "on-secondary-fixed-variant": "#135129",
+                    "on-tertiary-fixed": "#410001",
+                    "on-tertiary-fixed-variant": "#82261e",
+                    "surface": "#f9f9f9"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "fontFamily": {
+                    "headline": ["Plus Jakarta Sans"],
+                    "body": ["Inter"],
+                    "label": ["Inter"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        body { font-family: 'Inter', sans-serif; }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        body {
+            min-height: max(884px, 100dvh);
+        }
+    </style>
+</head>
+<body class="bg-surface-container-low text-on-surface min-h-screen">
+<!-- TopAppBar -->
+<header class="fixed top-0 w-full z-50 bg-[#f9f9f9]/85 dark:bg-gray-900/85 backdrop-blur-md flex justify-between items-center px-4 h-16">
+<div class="flex items-center gap-4">
+<button class="w-10 h-10 flex items-center justify-center rounded-full hover:bg-gray-200/50 transition-colors">
+<span class="material-symbols-outlined text-[#006d33] dark:text-[#07C160]" data-icon="search">search</span>
+</button>
+</div>
+<h1 class="font-['Plus_Jakarta_Sans'] font-bold text-xl text-[#1a1c1c] dark:text-white">耳语</h1>
+<div class="flex items-center gap-2">
+<button class="w-10 h-10 flex items-center justify-center rounded-full hover:bg-gray-200/50 transition-colors">
+<span class="material-symbols-outlined text-[#006d33] dark:text-[#07C160]" data-icon="add">add</span>
+</button>
+</div>
+</header>
+<main class="pt-16 pb-24 max-w-2xl mx-auto">
+<!-- Search Section -->
+<div class="px-4 py-3">
+<div class="relative group">
+<div class="absolute inset-y-0 left-4 flex items-center pointer-events-none">
+<span class="material-symbols-outlined text-outline text-sm" data-icon="search">search</span>
+</div>
+<input class="w-full bg-surface-container-lowest h-11 pl-11 pr-4 rounded-full border-none focus:ring-2 focus:ring-primary/20 text-body-md placeholder:text-outline transition-all duration-200" placeholder="搜索" type="text"/>
+</div>
+</div>
+<!-- Chat List -->
+<div class="mt-2 space-y-0.5">
+<!-- Chat Item: Unread -->
+<div class="bg-surface-container-lowest px-4 py-4 flex items-center gap-4 hover:bg-surface-container-high transition-colors cursor-pointer">
+<div class="relative shrink-0">
+<img alt="Avatar" class="w-14 h-14 rounded-xl object-cover" data-alt="Close-up portrait of a professional man" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCLeZsY1ZUuPQg5xOdOU2mqeU08iRBiiLepErhztCXqoMDFw8t9gtChcasc3EBxGTQIzfTtzfWoRsPoIsxguCOJWxxcA86amsUvytDqRIBvXJgbqafsZ0RTX-DA7J9PmaxXW0nfl2Tb8OsCLrBqV05gX0gLk97n-zG7Usc7aEPq2jtJH545zAzO-vPZotEat5moslqSoebPMEhhsDEOZ3NECU-mAoxzF6nEAIsdwjYqDE2Nr7y3bBROzKPD5q3sqg83FXiAMEN3az4"/>
+<div class="absolute -top-1 -right-1 w-5 h-5 bg-primary-container border-2 border-surface-container-lowest rounded-full flex items-center justify-center">
+<span class="text-[10px] font-bold text-white">2</span>
+</div>
+</div>
+<div class="flex-1 min-w-0 border-b border-surface-container-low pb-1">
+<div class="flex justify-between items-baseline mb-1">
+<h2 class="font-headline font-semibold text-on-background truncate">Marcus Thorne</h2>
+<span class="text-label-sm text-outline font-medium">上午10:42</span>
+</div>
+<p class="text-body-md text-on-surface-variant truncate font-medium">建筑方案已经准备好供您审阅。请告诉我...</p>
+</div>
+</div>
+<!-- Chat Item: Read -->
+<div class="bg-surface-container-lowest px-4 py-4 flex items-center gap-4 hover:bg-surface-container-high transition-colors cursor-pointer">
+<div class="shrink-0">
+<img alt="Avatar" class="w-14 h-14 rounded-xl object-cover" data-alt="Vibrant portrait of a woman" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCvPyLlOzf0F-wZcb8rTqjtzjNbMH6VuCa5hvW4pgmI7N61p9L6z1CewhJNCpNEmywaKz1AGsgfxrcf4OHQ928VhYzLejHnnI8UVWLhEKQNyPWqedWNwF3Z8QALUSfwyZiLgGYPvnvb-unP4jhjyMf8wkyvfLtqoi1p1HXzuD2E_C2FuuLyrNTN17Lyu_6qusJPeK8sql7dlAeMeg6kqhL1zFmJ2Gglj-x8rKiOXUKY9YrrdVsiy2vA1pyVEs3kWCX-uvz31CFJYQQ"/>
+</div>
+<div class="flex-1 min-w-0 border-b border-surface-container-low pb-1">
+<div class="flex justify-between items-baseline mb-1">
+<h2 class="font-headline font-semibold text-on-background truncate">Elena Rodriguez</h2>
+<span class="text-label-sm text-outline font-medium">昨天</span>
+</div>
+<p class="text-body-md text-on-surface-variant truncate">很高兴能叙旧！周五的画廊开幕式见。</p>
+</div>
+</div>
+<!-- Chat Item: System/Group -->
+<div class="bg-surface-container-lowest px-4 py-4 flex items-center gap-4 hover:bg-surface-container-high transition-colors cursor-pointer">
+<div class="shrink-0 flex w-14 h-14 bg-secondary-container rounded-xl items-center justify-center">
+<span class="material-symbols-outlined text-secondary" data-icon="groups">groups</span>
+</div>
+<div class="flex-1 min-w-0 border-b border-surface-container-low pb-1">
+<div class="flex justify-between items-baseline mb-1">
+<h2 class="font-headline font-semibold text-on-background truncate">设计庇护所集体</h2>
+<span class="text-label-sm text-outline font-medium">星期二</span>
+</div>
+<p class="text-body-md text-on-surface-variant truncate"><span class="text-primary font-medium">Julian:</span> 看看我发现的这些新的玻璃拟态纹理。</p>
+</div>
+</div>
+<!-- Chat Item: Read -->
+<div class="bg-surface-container-lowest px-4 py-4 flex items-center gap-4 hover:bg-surface-container-high transition-colors cursor-pointer">
+<div class="shrink-0">
+<img alt="Avatar" class="w-14 h-14 rounded-xl object-cover" data-alt="Portrait of a creative professional" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAsXMDdepqWVufzOotn7YmnT1efYJ7-4goS9QDjTS5bHgSTj0BhE-lL59iNpE1XLZ06ds42FYaWcYxlpkg0iXow3MLUfv-ZFUNWMRgHXKf0JcHnUhCLKyqTqWfLczkPCDv_UfmdimoMhNF-rhz0vocWWOn3JBHftgH5Ft4q10d_wWgxtPi_aFb2rvWvF6IFMv7P746UGD-5hWqDn4wdGgr07E_Hw1kqWkDPPcTqx9JSZi3N5MlVG3sJH0v7gL6F5IwpzYHNftEiMzA"/>
+</div>
+<div class="flex-1 min-w-0 border-b border-surface-container-low pb-1">
+<div class="flex justify-between items-baseline mb-1">
+<h2 class="font-headline font-semibold text-on-background truncate">Arthur Vance</h2>
+<span class="text-label-sm text-outline font-medium">1月12日</span>
+</div>
+<p class="text-body-md text-on-surface-variant truncate">合同已签署并送达办公室。</p>
+</div>
+</div>
+<!-- Chat Item: Read -->
+<div class="bg-surface-container-lowest px-4 py-4 flex items-center gap-4 hover:bg-surface-container-high transition-colors cursor-pointer">
+<div class="shrink-0">
+<img alt="Avatar" class="w-14 h-14 rounded-xl object-cover" data-alt="Minimalist close-up portrait" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBlGSUKsm3diYG3qcBCfOJ_ZCeAytklVeCXfSCzxayVDe3mR26jfKXxVC2i1Y45NYOTTEh-UhO0wZ7Oqir0_E73AoWZ_LKpfMK2HTasknmOSGuZr5GU1Likmdr9RYrYUKY4oiN1YQyMUppcYhBYpMx3J-JRClyHrhdYNoyw7dEEXqoFV5Uge6Wb_OXrvzSSLPW0yKOvQFljrqt5ZiotqPQFs5P262oby24SBujEd56Sb1M3qupFU00v8qk2ZGgxAuiylmGGaguQRxA"/>
+</div>
+<div class="flex-1 min-w-0 border-b border-surface-container-low pb-1">
+<div class="flex justify-between items-baseline mb-1">
+<h2 class="font-headline font-semibold text-on-background truncate">Sasha Grey</h2>
+<span class="text-label-sm text-outline font-medium">1月10日</span>
+</div>
+<p class="text-body-md text-on-surface-variant truncate">[图片]</p>
+</div>
+</div>
+</div>
+</main>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 left-0 w-full h-20 flex justify-around items-center px-6 bg-[#f9f9f9] dark:bg-gray-900 pb-safe z-50">
+<div class="flex flex-col items-center justify-center text-[#07C160] dark:text-[#07C160] bg-[#e2e2e2]/30 dark:bg-gray-800 rounded-xl px-3 py-1 cursor-pointer transition-all duration-200 cubic-bezier(0.2,0,0,1) scale-95 active:scale-90">
+<span class="material-symbols-outlined" data-icon="chat_bubble" style="font-variation-settings: 'FILL' 1;">chat_bubble</span>
+<span class="font-['Inter'] text-[10px] font-medium tracking-wide">聊天</span>
+</div>
+<div class="flex flex-col items-center justify-center text-gray-500 dark:text-gray-400 px-3 py-1 cursor-pointer hover:opacity-80 transition-opacity">
+<span class="material-symbols-outlined" data-icon="group">group</span>
+<span class="font-['Inter'] text-[10px] font-medium tracking-wide">通讯录</span>
+</div>
+<div class="flex flex-col items-center justify-center text-gray-500 dark:text-gray-400 px-3 py-1 cursor-pointer hover:opacity-80 transition-opacity">
+<span class="material-symbols-outlined" data-icon="explore">explore</span>
+<span class="font-['Inter'] text-[10px] font-medium tracking-wide">发现</span>
+</div>
+<div class="flex flex-col items-center justify-center text-gray-500 dark:text-gray-400 px-3 py-1 cursor-pointer hover:opacity-80 transition-opacity">
+<span class="material-symbols-outlined" data-icon="person">person</span>
+<span class="font-['Inter'] text-[10px] font-medium tracking-wide">我</span>
+</div>
+</nav>
+</body></html>

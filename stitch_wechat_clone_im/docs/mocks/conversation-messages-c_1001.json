@@ -1,0 +1,121 @@
+{
+  "code": 0,
+  "message": "ok",
+  "data": {
+    "items": [
+      {
+        "message_id": "m_10001",
+        "client_msg_id": "client_seed_001",
+        "seq": 209,
+        "conversation_id": "c_1001",
+        "sender_user_id": "u_2001",
+        "message_type": "text",
+        "content": {
+          "text": {
+            "text": "你看到新圣殿项目的最终建筑渲染图了吗？我觉得色调分层效果非常完美。"
+          }
+        },
+        "sent_at": "2026-04-17T10:42:00+08:00",
+        "send_status": "sent"
+      },
+      {
+        "message_id": "m_10002",
+        "client_msg_id": "client_seed_002",
+        "seq": 210,
+        "conversation_id": "c_1001",
+        "sender_user_id": "u_10001",
+        "message_type": "text",
+        "content": {
+          "text": {
+            "text": "我刚刚看过了！“无缝”规则在大厅的应用让空间感变得非常有呼吸感。"
+          }
+        },
+        "sent_at": "2026-04-17T10:44:00+08:00",
+        "send_status": "sent"
+      },
+      {
+        "message_id": "m_10003",
+        "client_msg_id": "client_seed_003",
+        "seq": 211,
+        "conversation_id": "c_1001",
+        "sender_user_id": "u_2001",
+        "message_type": "text",
+        "content": {
+          "text": {
+            "text": "没错。这就是我们想要追求的“建筑耳语”。"
+          }
+        },
+        "sent_at": "2026-04-17T10:45:00+08:00",
+        "send_status": "sent"
+      },
+      {
+        "message_id": "m_10004",
+        "client_msg_id": "client_seed_004",
+        "seq": 212,
+        "conversation_id": "c_1001",
+        "sender_user_id": "u_2001",
+        "message_type": "text",
+        "content": {
+          "text": {
+            "text": "我们下午 2 点还要见面确定调色板吗？我想确保主容器绿色足够亮眼。"
+          }
+        },
+        "sent_at": "2026-04-17T10:45:20+08:00",
+        "send_status": "sent"
+      },
+      {
+        "message_id": "m_10005",
+        "client_msg_id": "client_seed_005",
+        "seq": 213,
+        "conversation_id": "c_1001",
+        "sender_user_id": "u_10001",
+        "message_type": "image",
+        "content": {
+          "image": {
+            "media_id": "media_1001",
+            "url": "https://cdn.example.com/im/c_1001/2026/04/17/media_1001.jpg",
+            "width": 1080,
+            "height": 1440,
+            "size": 245312
+          }
+        },
+        "sent_at": "2026-04-17T10:46:05+08:00",
+        "send_status": "sent"
+      },
+      {
+        "message_id": "m_10006",
+        "client_msg_id": "client_seed_006",
+        "seq": 214,
+        "conversation_id": "c_1001",
+        "sender_user_id": "u_2001",
+        "message_type": "voice",
+        "content": {
+          "voice": {
+            "media_id": "media_2001",
+            "url": "https://cdn.example.com/im/c_1001/2026/04/17/media_2001.m4a",
+            "duration_ms": 8200,
+            "size": 87321
+          }
+        },
+        "sent_at": "2026-04-17T10:46:22+08:00",
+        "send_status": "sent"
+      },
+      {
+        "message_id": "m_10007",
+        "client_msg_id": "client_seed_007",
+        "seq": 215,
+        "conversation_id": "c_1001",
+        "sender_user_id": "u_system",
+        "message_type": "system",
+        "content": {
+          "system": {
+            "text": "你已开启当前会话的端到端加密提醒。"
+          }
+        },
+        "sent_at": "2026-04-17T10:46:40+08:00",
+        "send_status": "sent"
+      }
+    ],
+    "next_cursor": "cursor_msg_208"
+  }
+}

@@ -1,0 +1,73 @@
+[
+  {
+    "event": "pong",
+    "trace_id": "trace_ws_000",
+    "ts": "2026-04-17T10:46:59+08:00",
+    "data": {}
+  },
+  {
+    "event": "message.new",
+    "trace_id": "trace_ws_001",
+    "ts": "2026-04-17T10:47:00+08:00",
+    "data": {
+      "conversation_id": "c_1001",
+      "message": {
+        "message_id": "m_10100",
+        "client_msg_id": "client_remote_001",
+        "seq": 221,
+        "conversation_id": "c_1001",
+        "sender_user_id": "u_2001",
+        "message_type": "text",
+        "content": {
+          "text": {
+            "text": "到时见。☕️"
+          }
+        },
+        "sent_at": "2026-04-17T10:47:10+08:00",
+        "send_status": "sent"
+      }
+    }
+  },
+  {
+    "event": "message.ack",
+    "trace_id": "trace_ws_002",
+    "ts": "2026-04-17T10:47:00+08:00",
+    "data": {
+      "conversation_id": "c_1001",
+      "client_msg_id": "client_5b2c6b5e_001",
+      "message_id": "m_10099",
+      "seq": 220
+    }
+  },
+  {
+    "event": "message.read",
+    "trace_id": "trace_ws_003",
+    "ts": "2026-04-17T10:47:30+08:00",
+    "data": {
+      "conversation_id": "c_1001",
+      "user_id": "u_2001",
+      "last_read_seq": 220
+    }
+  },
+  {
+    "event": "conversation.updated",
+    "trace_id": "trace_ws_004",
+    "ts": "2026-04-17T10:47:30+08:00",
+    "data": {
+      "conversation_id": "c_1001",
+      "last_message_preview": "到时见。☕️",
+      "last_message_at": "2026-04-17T10:47:10+08:00",
+      "unread_count": 0
+    }
+  },
+  {
+    "event": "presence.changed",
+    "trace_id": "trace_ws_005",
+    "ts": "2026-04-17T10:48:00+08:00",
+    "data": {
+      "user_id": "u_2001",
+      "status": "offline",
+      "last_active_at": "2026-04-17T10:47:55+08:00"
+    }
+  }
+]

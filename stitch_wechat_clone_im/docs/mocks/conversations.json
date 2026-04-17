@@ -1,0 +1,79 @@
+{
+  "code": 0,
+  "message": "ok",
+  "data": {
+    "items": [
+      {
+        "conversation_id": "c_1001",
+        "type": "single",
+        "title": "Marcus Thorne",
+        "avatar_url": "https://cdn.example.com/avatar/marcus.png",
+        "avatar_text": "M",
+        "last_message_preview": "建筑方案已经准备好供您审阅。请告诉我你的看法。",
+        "last_message_sender_name": null,
+        "last_message_at": "2026-04-17T10:42:00+08:00",
+        "unread_count": 2,
+        "is_pinned": false,
+        "is_muted": false,
+        "presence_status": "online"
+      },
+      {
+        "conversation_id": "c_1002",
+        "type": "single",
+        "title": "Elena Rodriguez",
+        "avatar_url": "https://cdn.example.com/avatar/elena.png",
+        "avatar_text": "E",
+        "last_message_preview": "很高兴叙旧！周五的画廊开幕式见。",
+        "last_message_sender_name": null,
+        "last_message_at": "2026-04-16T19:20:00+08:00",
+        "unread_count": 0,
+        "is_pinned": false,
+        "is_muted": false,
+        "presence_status": "offline"
+      },
+      {
+        "conversation_id": "c_1003",
+        "type": "group",
+        "title": "设计庇护所集体",
+        "avatar_url": null,
+        "avatar_text": "设",
+        "last_message_preview": "看看我发现的这些新的玻璃拟态纹理。",
+        "last_message_sender_name": "Julian",
+        "last_message_at": "2026-04-15T14:18:00+08:00",
+        "unread_count": 0,
+        "is_pinned": true,
+        "is_muted": false,
+        "presence_status": "offline"
+      },
+      {
+        "conversation_id": "c_1004",
+        "type": "single",
+        "title": "Arthur Vance",
+        "avatar_url": "https://cdn.example.com/avatar/arthur.png",
+        "avatar_text": "A",
+        "last_message_preview": "合同已签署并送达办公室。",
+        "last_message_sender_name": null,
+        "last_message_at": "2026-01-12T09:10:00+08:00",
+        "unread_count": 0,
+        "is_pinned": false,
+        "is_muted": false,
+        "presence_status": "offline"
+      },
+      {
+        "conversation_id": "c_1005",
+        "type": "single",
+        "title": "Sasha Grey",
+        "avatar_url": "https://cdn.example.com/avatar/sasha.png",
+        "avatar_text": "S",
+        "last_message_preview": "[图片]",
+        "last_message_sender_name": null,
+        "last_message_at": "2026-01-10T20:31:00+08:00",
+        "unread_count": 0,
+        "is_pinned": false,
+        "is_muted": true,
+        "presence_status": "offline"
+      }
+    ],
+    "next_cursor": null
+  }
+}

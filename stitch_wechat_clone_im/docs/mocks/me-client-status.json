@@ -1,0 +1,9 @@
+{
+  "code": 0,
+  "message": "ok",
+  "data": {
+    "encrypted": true,
+    "encrypted_label": "Encrypted Sanctuary",
+    "current_version": "v8.0.45"
+  }
+}
